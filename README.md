@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Diksha<br><br>🎓 4th Year B.Tech CSE Student<br>💻 Full-Stack (MERN) Developer | Python Learner<br><br>I’m a Computer Science student who loves building real-world web applications and learning new tech every day.<br>Right now, I’m strengthening my Python skills while actively working with the MERN stack.<br><br> Tech Stack<br><br>Frontend:<br><br>HTML5, CSS3, JavaScript<br><br>React.js<br><br>Backend:<br><br>Node.js, Express.js<br><br>Databases:<br><br>MongoDB<br><br>MySQL<br><br>Programming:<br><br>JavaScript<br><br>Python (currently learning & practicing)<br><br>🛠 Tools & Platforms<br><br>VS Code, Sublime Text<br><br>Git & GitHub<br><br>REST APIs<br><br> Currently Learning<br><br>Advanced Python<br><br>Writing clean & scalable backend code<br><br>Improving problem-solving & project structure<br><br> Goals<br><br>Build impactful full-stack projects<br><br>Crack a good software developer role<br><br>Keep growing as a developer, one commit at a time<br><br>
+👋 Hi, I’m Diksha<br><br>🎓 4th Year B.Tech CSE Student<br>💻 Full-Stack (MERN) Developer | Python Learner<br><br>I’m a Computer Science student who loves building real-world web applications and learning new tech every day.<br>Right now, I’m strengthening my Python skills while actively working with the MERN stack.<br><br> 🛠 Tools & Platforms<br><br>VS Code, Sublime Text<br><br>Git & GitHub<br><br>REST APIs<br><br> Currently Learning<br><br>Advanced Python<br><br>Writing clean & scalable backend code<br><br>Improving problem-solving & project structure<br><br> Goals<br><br>Build impactful full-stack projects<br><br>Crack a good software developer role<br><br>Keep growing as a developer, one commit at a time<br><br>
 
 
 ## 🌐 Socials:
@@ -18,4 +18,4 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=Dikshatiwari204&icon=2&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
